@@ -1,0 +1,8 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/jveda/Desktop/IEEE_FPGA/ieeefpga/ieeefpga.srcs/sources_1/new/conv3x3.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv3x3
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/jveda/Desktop/IEEE_FPGA/ieeefpga/ieeefpga.srcs/sources_1/new/relu.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module relu
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/jveda/Desktop/IEEE_FPGA/ieeefpga/ieeefpga.srcs/sources_1/new/top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/jveda/Desktop/IEEE_FPGA/ieeefpga/ieeefpga.srcs/sim_1/new/tb_image.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_image

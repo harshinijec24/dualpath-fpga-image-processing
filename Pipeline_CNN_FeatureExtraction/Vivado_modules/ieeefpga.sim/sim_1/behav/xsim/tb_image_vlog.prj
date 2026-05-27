@@ -1,0 +1,12 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../2025.2/Vivado/data/rsb/busdef" --include "../../../../../" \
+"../../../../ieeefpga.srcs/sources_1/new/conv3x3.v" \
+"../../../../ieeefpga.srcs/sources_1/new/relu.v" \
+"../../../../ieeefpga.srcs/sources_1/new/top.v" \
+"../../../../ieeefpga.srcs/sim_1/new/tb_image.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
